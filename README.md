@@ -1,4 +1,4 @@
-# xenition-com
+# Xenition
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-xenition-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://xenition.com/
+Xenition provides an AI-powered workspace that unifies document creation, design, code, app development, and data research into a single collaborative environment. Users can generate slides, code, images, and full applications through conversational interfaces, with results flowing across 23 editing surfaces that share a common memory. The platform offers over 200 built‑in tools, smart forms, and app connectors, supporting free starter plans with 25,000 credits and no credit‑card requirement. Xenition emphasizes data privacy, allowing users to export or delete their work at any time.
+
+**Areas:** AI · Workspace · Collaboration · Automation · Productivity
+
+## Xenition on APIs.io
+
+Everything profiled for Xenition is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xenition-com/](https://apis.io/providers/xenition-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Xenition API](https://apis.io/apis/xenition-com/xenition-api/) — Provides AI-powered workspace capabilities via a unified API as described in the documentation.
+- [Xenition API](https://apis.io/apis/xenition-com/xenition-com-api/) — Xenition API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1UsageResponse](https://apis.io/schemas/xenition-com/xenition-com-get-api-v1-usage-response/)
+- [PostApiV1ActionsAddTaskResponse](https://apis.io/schemas/xenition-com/xenition-com-post-api-v1-actions-add-task-response/)
+- [PostApiV1ChatCompletionsResponse](https://apis.io/schemas/xenition-com/xenition-com-post-api-v1-chat-completions-response/)
+- [PostApiV1ImagesGenerationsRequest](https://apis.io/schemas/xenition-com/xenition-com-post-api-v1-images-generations-request/)
+- [PostApiV1VideosRequest](https://apis.io/schemas/xenition-com/xenition-com-post-api-v1-videos-request/)
+- [PostChatCompletionsRequest](https://apis.io/schemas/xenition-com/xenition-com-post-chat-completions-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Xenition Com Context](https://apis.io/jsonld/xenition-com/xenition-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Xenition API Rules](https://apis.io/rules/xenition-com/xenition-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Xenition Domain Security](https://apis.io/security/xenition-com/xenition-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Xenition Plans Pricing](https://apis.io/plans/xenition-com/xenition-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://xenition.com/)
+- [Documentation](https://xenition.com/docs/api)
+- [Getting started](https://xenition.com/forms/onboarding-checklist)
+- [Pricing](https://xenition.com/pricing)
+- [Support](https://xenition.com/support)
+- [Blog](https://xenition.com/blog)
+- [Terms of service](https://xenition.com/terms)
+- [Privacy policy](https://xenition.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 47.5** — developing · rubric 0.27.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.3 |
+| Contract quality | 45.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 60.0 |
+
+**Agent readiness 37.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xenition-com/](https://apis.io/providers/xenition-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Xenition: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xenition-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
